@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BookYourLab / Cart Geek – Homepage</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<script src="js/script.js"></script>
+
+<body>
+
+  <!-- header -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#">
+        <img src="assets/logo.png" alt="Logo" height="42" />
+      </a>
+
+      <form class="search" role="search">
+        <span class="search__icon">
+          <img src="assets/ic-search.png" alt="" />
+        </span>
+        <input class="search__input" type="text" placeholder="Search  For Diagnostic Tests / Health Checkup / Scan" />
+        <button class="search__mic" type="button" aria-label="voice search">
+          <img src="assets/ic-mic.png" alt="" />
+        </button>
+      </form>
+
+      <div class="topbar__actions">
+        <button class="flag">
+          <img src="assets/flag.png" alt="IN" />
+          <span>IN</span>
+          <img class="caret" src="assets/ic-caret-down.svg" alt="" />
+        </button>
+
+        <button class="linkish">
+          Hello, <strong>Sign In</strong>
+          <img class="caret" src="assets/ic-caret-down.svg" alt="" />
+        </button>
+
+        <button class="linkish">
+          <small>Location</small>
+          <strong>Mumbai</strong>
+          <img class="caret" src="assets/ic-caret-down.svg" alt="" />
+        </button>
+
+        <button class="btn-outline">
+          <img src="assets/ic-upload.svg" alt="" />
+          Upload Prescription
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="navrow">
+    <div class="container navrow__inner">
+      <button class="hamburger" aria-label="Open categories">
+        <img src="assets/ic-menu.svg" alt="">
+      </button>
+
+      <ul class="navrow__menu">
+        <li><a class="is-active" href="#">Diagnostic Tests</a></li>
+        <li><a href="#">Preventive Health Check</a></li>
+        <li><a href="#">Health Scan</a></li>
+        <li><a href="#">Deal Of The Day</a></li>
+        <li><a href="#">Subscription</a></li>
+        <li><a href="#">COVID-19</a></li>
+        <li><a href="#">Customer Service</a></li>
+      </ul>
+
+      <a class="hotline" href="tel:+919090666333">
+        <img src="assets/ic-whatsapp.png" alt="">
+        (+91) 9090 666 333
+      </a>
+    </div>
+  </nav>
+
+<!--hero section-->
+  <section class="hero fade-in-up">
+    <img class="hero__vector hero__vector--triangles" src="assets/hero-vector.svg" alt="" />
+    <div class="container hero__inner">
+      <div class="hero__left">
+        <h1>Best PET CT Services<br/>At Affordable Prices</h1>
+        <p>
+          Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the
+          industry's standard dummy.
+        </p>
+        <a class="btn-solid" href="#">Check Out Now</a>
+      </div>
+
+      <div class="hero__right">
+        <img class="hero__machine" src="assets/hero-machine.png" alt="PET/CT Scanner">
+      </div>
+    </div>
+    <a class="fab-call" href="tel:+919090666333" aria-label="Call now">
+      <img src="assets/ic-call.png" alt="">
+    </a>
+  </section>
+
+  <!-- health packages -->
+  <section class="packs fade-in-up">
+    <div class="container">
+      <div class="packs__head">
+        <h5>Health Packages</h5>
+        <h3>Popular Health Check Packs</h3>
+      </div>
+
+      <div class="packs__carousel">
+        <button class="carousel__arrow is-left" aria-label="Previous">
+          <img src="assets/ic-arrow-left.png" alt="">
+        </button>
+
+        <div class="packs__grid">
+          <article class="card">
+            <div class="card__badge">50% OFF</div>
+            <img class="card__image" src="assets/card-1.jpg" alt="">
+            <div class="card__body">
+              <h4>Full Body Health Checkup</h4>
+              <p class="card__tests">79 Tests</p>
+              <p class="card__price">
+                <span class="strike">₹ 3000/-</span>
+                <span class="now">₹ 1300/-</span>
+              </p>
+              <a class="btn-ghost" href="#">Add To Cart</a>
+            </div>
+          </article>
+
+          <article class="card is-featured">
+            <div class="card__badge">50% OFF</div>
+            <img class="card__image" src="assets/card-2.jpg" alt="">
+            <div class="card__body">
+              <h4>Full Body Health Checkup</h4>
+              <p class="card__tests">79 Tests</p>
+              <p class="card__price">
+                <span class="strike">₹ 3000/-</span>
+                <span class="now">₹ 1300/-</span>
+              </p>
+              <a class="btn-ghost" href="#">Add To Cart</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__badge">50% OFF</div>
+            <img class="card__image" src="assets/card-3.jpg" alt="">
+            <div class="card__body">
+              <h4>Full Body Health Checkup</h4>
+              <p class="card__tests">79 Tests</p>
+              <p class="card__price">
+                <span class="strike">₹ 3000/-</span>
+                <span class="now">₹ 1300/-</span>
+              </p>
+              <a class="btn-ghost" href="#">Add To Cart</a>
+            </div>
+          </article>
+        </div>
+
+        <button class="carousel__arrow is-right" aria-label="Next">
+          <img src="assets/ic-arrow-right.png" alt="">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- suggestor -->
+<section class="suggestor fade-in-up">
+  <div class="container suggestor__inner">
+
+    <div class="suggestor__left">
+      <img src="assets/human-body.png" class="suggestor__image" alt="Human Body Organ Selection">
+      <div class="suggestor__tag">Heart</div>
+    </div>
+
+    <div class="suggestor__right">
+      <p class="suggestor__section-title">Health Checkups</p>
+      <h2 class="suggestor__title">Let Us Suggest You The Best</h2>
+      <p class="suggestor__subtitle">Select a body organ and we'll suggest the best available tests to help in precise diagnosis of the problem.</p>
+
+      <div class="suggestor__form">
+        <select>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+
+        <select>
+          <option>Below 30 Years</option>
+          <option>30 - 50 Years</option>
+          <option>Above 50 Years</option>
+        </select>
+      </div>
+
+      <h3 class="suggestor__subheading">Commonly faced issues related Heart</h3>
+      <div class="suggestor__issues">
+        <button>Dizziness</button>
+        <button>Chest Pain</button>
+        <button>Shortness Of Breath</button>
+        <button>Fatigue</button>
+        <button>Pressure</button>
+      </div>
+
+      <h3 class="suggestor__subheading">Suggested Preventive health profile</h3>
+      <div class="suggestor__cards">
+        <div class="suggestor-card">
+          <img src="assets/health-icon.png" alt="">
+          <span>Test one</span>
+          <button class="btn-outline-small">Know More</button>
+        </div>
+
+        <div class="suggestor-card">
+          <img src="assets/health-icon.png" alt="">
+          <span>Test two</span>
+          <button class="btn-outline-small">Know More</button>
+        </div>
+
+        <div class="suggestor-card">
+          <img src="assets/health-icon.png" alt="">
+          <span>Test three</span>
+          <button class="btn-outline-small">Know More</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- why choose us -->
+
+<section class="whychoose fade-in-up">
+  <div class="container whychoose__inner">
+
+    <div class="whychoose__cards">
+
+      <div class="why-card">
+        <img src="assets/icon-tests.png" alt="Tests" />
+        <h4>600+ Different Tests</h4>
+        <p>Experienced Professionals</p>
+      </div>
+
+      <div class="why-card">
+        <img src="assets/icon-technology.png" alt="Technology" />
+        <h4>High-End Technology</h4>
+        <p>State-Of-The-Art Technology</p>
+      </div>
+
+      <div class="why-card">
+        <img src="assets/icon-sampling.png" alt="Sampling" />
+        <h4>Free Home Sampling</h4>
+        <p>Sampling At Your Address</p>
+      </div>
+
+      <div class="why-card">
+        <img src="assets/icon-support.png" alt="Support" />
+        <h4>Patient Support</h4>
+        <p>Advice And Recommendations</p>
+      </div>
+
+    </div>
+
+    <div class="whychoose__content">
+      <p class="why-title-small">Why Choose Us</p>
+      <h2 class="why-title">We'll Ensure You Always<br>Get The Best Results</h2>
+
+      <p class="why-desc">
+        Your full-service lab for clinical trials. Our mission is to ensure the generation of accurate.
+        Novalab is registered with the following governmental agencies:
+      </p>
+
+      <ul class="why-list">
+        <li>Drug Enforcement Agency (DEA) No. RG0105216</li>
+        <li>Food and Drug Administration (FDA) No. 2182801</li>
+        <li>International Standards Organization (ISO9001 and ISO17025)</li>
+        <li>United States Department of Agriculture (USDA) No. 35-R-034</li>
+      </ul>
+
+      <a href="#" class="why-btn">View List</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- popular tests-->
+<section class="popular-tests fade-in-up">
+  <div class="container">
+
+    <p class="popular-tests__subtitle">Our Tests</p>
+    <h2 class="popular-tests__title">Most Popular Tests</h2>
+
+    <div class="popular-tests__wrapper">
+
+      <!-- Left Arrow -->
+      <button class="tests-arrow left" id="testsPrev">
+        <img src="assets/ic-arrow-left.png" alt="previous">
+      </button>
+
+      <div class="tests-slider" id="testsSlider">
+
+        <div class="test-card">
+          <img src="assets/test1.png" class="test-img" alt="">
+          <div class="test-content">
+            <h3>Microbiology Tests</h3>
+            <p>Capitalize On Low Hanging Fruit To Identify A Ballpark Value Added Activity To Beta Test.</p>
+            <a href="#" class="test-link">FIND OUT MORE ></a>
+          </div>
+        </div>
+
+        <div class="test-card">
+          <img src="assets/test2.png" class="test-img" alt="">
+          <div class="test-content">
+            <h3>Histopatology Tests</h3>
+            <p>Capitalize On Low Hanging Fruit To Identify A Ballpark Value Added Activity To Beta Test.</p>
+            <a href="#" class="test-link">FIND OUT MORE ></a>
+          </div>
+        </div>
+
+        <div class="test-card">
+          <img src="assets/test3.png" class="test-img" alt="">
+          <div class="test-content">
+            <h3>Hemoglobin Tests</h3>
+            <p>Capitalize On Low Hanging Fruit To Identify A Ballpark Value Added Activity To Beta Test.</p>
+            <a href="#" class="test-link">FIND OUT MORE ></a>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="tests-arrow right" id="testsNext">
+        <img src="assets/ic-arrow-right.png" alt="next">
+      </button>
+
+    </div>
+  </div>
+</section>
+
+
+<!--  test by habbit -->
+<section class="habit-tests fade-in-up">
+  <div class="habit-bg"></div>
+
+  <div class="container habit-content">
+    <p class="habit-subtitle">Our Tests</p>
+    <h2 class="habit-title">Browse Test By Habit</h2>
+
+    <div class="habit-grid">
+
+      <div class="habit-card">
+        <img src="assets/alcohol.png" alt="">
+        <p>Alcoholism</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/stress.png" alt="">
+        <p>Stress</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/nosleep.png" alt="">
+        <p>No Sleep</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/noexercise.png" alt="">
+        <p>Zero Exercise</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/junkfood.png" alt="">
+        <p>Junk Food</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/smoking.png" alt="">
+        <p>Smoking</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/poor-nutrition.png" alt="">
+        <p>Poor Nutrition</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/pooreating.png" alt="">
+        <p>Poor Eating</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/low-iron-diet.png" alt="">
+        <p>Low Iron Diet</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/anger.png" alt="">
+        <p>Anger</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/heartburn.png" alt="">
+        <p>Heartburn</p>
+      </div>
+
+      <div class="habit-card">
+        <img src="assets/habit-medicine.png" alt="">
+        <p>Medicine Overuse</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- test by risks -->
+<section class="risk-tests fade-in-up">
+  <div class="container">
+
+    <p class="risk-subtitle">Our Tests</p>
+    <h2 class="risk-title">Browse Test By Risks</h2>
+
+    <div class="risk-wrapper">
+
+      <button class="risk-arrow left" id="riskPrev">
+        <img src="assets/ic-arrow-left.png" alt="previous">
+      </button>
+
+      <div class="risk-slider" id="riskSlider">
+
+        <div class="risk-card">
+          <img src="assets/risk-diabetes.png" class="risk-img" alt="">
+          <div class="risk-content">
+            <h3>Diabetes</h3>
+            <p>Capitalize on low hanging fruit to identify a ballpark value added activity to beta test.</p>
+            <a href="#" class="risk-link">FIND OUT MORE ></a>
+          </div>
+        </div>
+
+        <div class="risk-card">
+          <img src="assets/risk-heart.png" class="risk-img" alt="">
+          <div class="risk-content">
+            <h3>Heart</h3>
+            <p>Capitalize on low hanging fruit to identify a ballpark value added activity to beta test.</p>
+            <a href="#" class="risk-link">FIND OUT MORE ></a>
+          </div>
+        </div>
+
+        <div class="risk-card">
+          <img src="assets/risk-thyroid.png" class="risk-img" alt="">
+          <div class="risk-content">
+            <h3>Thyroid</h3>
+            <p>Capitalize on low hanging fruit to identify a ballpark value added activity to beta test.</p>
+            <a href="#" class="risk-link">FIND OUT MORE ></a>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="risk-arrow right" id="riskNext">
+        <img src="assets/ic-arrow-right.png" alt="next">
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- testimonial -->
+<section class="testimonial fade-in-up">
+  <div class="testimonial-bg"></div>
+
+  <div class="container testimonial-content">
+    <p class="testimonial-subtitle">Testimonial</p>
+    <h2 class="testimonial-title">What Our Patients Say</h2>
+
+    <p class="testimonial-quote">
+      “In our long association with Novalab the attribute which we admire most, is their passion for excellence.  
+      This passion is exemplified in a unique focus for quality both in their products as well as service,  
+      patients’ convenience and comfort.”
+    </p>
+
+    <p class="testimonial-name">Jennifer Lee</p>
+    <p class="testimonial-role">First Time Patient</p>
+  </div>
+</section>
+
+<!-- tests booked-->
+<section class="stats-section fade-in-up">
+  <div class="container stats-wrapper">
+
+    <div class="stat-box">
+      <div class="stat-icon">
+        <img src="assets/icon-tube.png" alt="">
+      </div>
+      <h3>500+</h3>
+      <p>Tests Booked</p>
+    </div>
+
+    <div class="stat-box">
+      <div class="stat-icon">
+        <img src="assets/icon-tube.png" alt="">
+      </div>
+      <h3>500+</h3>
+      <p>Tests Booked</p>
+    </div>
+
+    <div class="stat-box">
+      <div class="stat-icon">
+        <img src="assets/icon-tube.png" alt="">
+      </div>
+      <h3>500+</h3>
+      <p>Tests Booked</p>
+    </div>
+
+    <div class="stat-box">
+      <div class="stat-icon">
+        <img src="assets/icon-tube.png" alt="">
+      </div>
+      <h3>500+</h3>
+      <p>Tests Booked</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- app preview -->
+<section class="app-preview fade-in-up">
+
+  <img src="assets/shape-small.svg" class="shape-small" alt="">
+  <img src="assets/shape-big.svg" class="shape-big" alt="">
+
+  <div class="phones-container">
+    <img src="assets/phone-1.png" class="phone phone-1" alt="Phone Mockup 1">
+  </div>
+
+</section>
+
+
+
+<!-- news-letter -->
+<section class="newsletter fade-in-up">
+  <div class="container newsletter-inner">
+    <h3>SUBSCRIBE TO OUR NEWSLETTER</h3>
+
+    <div class="newsletter-form">
+      <input type="email" placeholder="Enter Your Email id">
+      <button>Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<!-- the OG footer-->
+<footer class="footer fade-in-up">
+
+  <div class="container footer-grid">
+
+    <div class="footer-col footer-about">
+      <img src="assets/logo.png" class="footer-logo" alt="BookYourLab">
+      <p>
+        Lorem ipsum is simply dummy text of the printing and typesetting industry.
+        Lorem ipsum has been the industry's standard dummy text ever since the 1500s.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#"><img src="assets/ic-facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="assets/ic-twitter.png" alt="Twitter"></a>
+        <a href="#"><img src="assets/ic-youtube.png" alt="YouTube"></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Career</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Franchise</a></li>
+        <li><a href="#">Statutory Compliance</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Popular Packages</h4>
+      <ul>
+        <li><a href="#">Molecular Diagnostics</a></li>
+        <li><a href="#">Molecular Hematology</a></li>
+        <li><a href="#">Microbiology</a></li>
+        <li><a href="#">Transfusion Medicine</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our Presence</h4>
+      <ul>
+        <li>Mumbai</li>
+        <li>Delhi</li>
+        <li>Agra</li>
+        <li>Ahmedabad</li>
+        <li>Ambala</li>
+        <li>Kolkata</li>
+        <li>Pune</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-features">
+    <div class="feature-item">
+      <img src="assets/ic-reliable.png">
+      <h3>Reliable</h3>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+    </div>
+
+    <div class="feature-item">
+      <img src="assets/ic-secure.png">
+      <h3>Secure</h3>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+    </div>
+
+    <div class="feature-item">
+      <img src="assets/ic-affordable.png">
+      <h3>Affordable</h3>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2025 All Rights Reserved by BookYourLab | Intermediq Tech Health Services Private Limited
+  </div>
+
+</footer>
+
+<button id="backToTop" class="back-to-top">↑</button>
+
+
+
+</body>
+</html>
